@@ -1,0 +1,6 @@
+id: mihoyo-bbs-tools
+name: 米游社辅助签到
+desc: 米游社辅助签到项目，包含自动获取米游币，多游戏签到等功能。
+os: true
+repo: https://github.com/Womsxd/MihoyoBBSTools
+alive: true

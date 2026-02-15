@@ -1,0 +1,8 @@
+id: xunkong
+name: 寻空
+name-zh: 寻空
+name-en: Xunkong
+desc: 记录旅途中发生的事。
+os: true
+repo: https://github.com/xunkong/xunkong
+alive: false

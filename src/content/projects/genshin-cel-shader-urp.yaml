@@ -1,0 +1,7 @@
+id: genshin-cel-shader-urp
+name: GenshinCelShaderURP
+desc: 基于 Unity 引擎 URP 管线的卡通渲染项目，旨在创建一套能还原原神角色卡通渲染方式的渲染库。
+url: https://github.com/Gaolingx/GenshinCelShaderURP
+os: true
+repo: https://github.com/Gaolingx/GenshinCelShaderURP
+alive: false

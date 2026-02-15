@@ -1,0 +1,7 @@
+id: genshin-gacha-export
+name: 原神抽卡记录导出
+name-en: Genshin Gacha Export
+desc: 原神抽卡记录导出工具。
+os: true
+repo: https://github.com/sunfkny/genshin-gacha-export
+alive: false

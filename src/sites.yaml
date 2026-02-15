@@ -1,0 +1,229 @@
+id: better-gi
+name: BetterGI
+name-zh: 更好的原神
+name-en: BetterGI
+desc: 一个基于计算机视觉技术，意图让原神变的更好的项目。
+url: https://github.com/babalae/better-genshin-impact
+os: true
+repo: https://github.com/babalae/better-genshin-impact
+alive: true
+
+id: starward
+name: Starward
+name-zh: Starward
+name-en: Starward
+desc: 一个为了解决 HoYoPlay (米哈游启动器) 的缺点而开发的开源第三方启动器，支持米哈游 PC 端的所有游戏，目标是完全替代官方启动器。
+url: https://github.com/Scighost/Starward
+os: true
+repo: https://github.com/Scighost/Starward
+alive: true
+
+id: genshin-wish-export
+name: 原神祈愿记录导出工具
+name-zh: 原神祈愿记录导出工具
+name-en: Genshin Wish Export
+desc: 通过读取游戏日志或者代理模式获取访问游戏祈愿记录 API 所需的 authKey，然后再使用获取到的 authKey 来读取游戏祈愿记录。
+url: https://github.com/biuuu/genshin-wish-export
+os: true
+repo: https://github.com/biuuu/genshin-wish-export
+alive: true
+
+id: collapse
+name: Collapse
+name-zh: Collapse
+name-en: Collapse
+desc: 启动器为所有当前已发布的米哈游游戏的游戏提供支持，甚至通过其插件系统支持外部游戏！
+url: https://github.com/CollapseLauncher/Collapse
+os: true
+repo: https://github.com/CollapseLauncher/Collapse
+alive: true
+
+id: paimon-moe
+name: paimon-moe
+name-zh: paimon-moe
+name-en: paimon-moe
+desc: 帮助你规划材料收集与体力消耗，记录你的游戏进度与祈愿结果。
+url: https://github.com/MadeBaruna/paimon-moe
+os: true
+repo: https://github.com/MadeBaruna/paimon-moe
+alive: true
+
+id: yas
+name: Yas
+name-zh: Yas
+name-en: Yas
+desc: 基于 SVTR 字符识别模型，使用原神字体对原神中会出现的字符串进行训练，达到更高的速度和更精确的结果。导出结果可以导入分析工具进行配装或者其他计算。
+url: https://github.com/wormtql/yas
+os: true
+repo: https://github.com/wormtql/yas
+alive: false
+
+id: genshin-artifact
+name: 莫娜占卜铺
+name-zh: 莫娜占卜铺
+name-en: Genshin Artifact
+desc: 伤害计算与分析、圣遗物配装与分析工具。
+url: https://github.com/wormtql/genshin_artifact
+os: true
+repo: https://github.com/wormtql/genshin_artifact
+alive: false
+
+id: mihoyo-bbs-tools
+name: 米游社辅助签到
+name-zh: 米游社辅助签到
+name-en: Mihoyo BBS Tools
+desc: 米游社辅助签到项目，包含自动获取米游币，多游戏签到等功能。
+url: https://github.com/Womsxd/MihoyoBBSTools
+os: true
+repo: https://github.com/Womsxd/MihoyoBBSTools
+alive: true
+
+id: little-paimon
+name: LittlePaimon
+name-zh: 小派蒙
+name-en: LittlePaimon
+desc: 基于Nonebot2的原神机器人，包括但不限于UID面板查询、抽卡记录分析、游戏攻略图鉴、实时便签、原石札记、群聊学习、群管等功能。
+url: https://github.com/CMHopeSunshine/LittlePaimon
+os: true
+repo: https://github.com/CMHopeSunshine/LittlePaimon
+alive: false
+
+id: cocogoat
+name: 椰羊
+name-zh: 椰羊
+name-en: Cocogoat
+desc: 成就管理工具。
+url: https://github.com/YuehaiTeam/cocogoat
+os: true
+repo: https://github.com/YuehaiTeam/cocogoat
+alive: true
+
+id: blender-miHoYo-shaders
+name: Blender-miHoYo-Shaders
+name-zh: Blender-miHoYo-Shaders
+name-en: Blender-miHoYo-Shaders
+desc: 适用于Blender/Goo Engine 3.3及以上版本的HoYoverse着色器。
+url: https://github.com/festivities/Blender-miHoYo-Shaders
+os: true
+repo: https://github.com/festivities/Blender-miHoYo-Shaders
+alive: false
+
+id: genshin-optimizer
+name: genshin-optimizer
+name-zh: genshin-optimizer
+name-en: Genshin Optimizer
+desc: 一个托管不同抽卡游戏优化网站的仓库。旨在帮助玩家优化神器以最大化角色的发挥，同时提供简洁、结构化的用户界面，并提供实时结果。
+url: https://github.com/frzyc/genshin-optimizer
+os: true
+repo: https://github.com/frzyc/genshin-optimizer
+alive: true
+
+id: xunkong
+name: 寻空
+name-zh: 寻空
+name-en: Xunkong
+desc: 记录旅途中发生的事。
+url: https://github.com/xunkong/xunkong
+os: true
+repo: https://github.com/xunkong/xunkong
+alive: false
+
+id: hoyo-glyphs
+name: HoYo Glyphs
+name-zh: HoYo Glyphs
+name-en: HoYo Glyphs
+desc: 这个仓库储存了米哈游的游戏里的架空文字的字体。
+url: https://github.com/SpeedyOrc-C/HoYo-Glyphs
+os: true
+repo: https://github.com/SpeedyOrc-C/HoYo-Glyphs
+alive: false
+
+id: genshin-gacha-export
+name: 原神抽卡记录导出
+name-zh: 原神抽卡记录导出
+name-en: Genshin Gacha Export
+desc: 原神抽卡记录导出工具。
+url: https://github.com/sunfkny/genshin-gacha-export
+os: true
+repo: https://github.com/sunfkny/genshin-gacha-export
+alive: false
+
+id: genshin-uid
+name: GenshinUID
+name-zh: GenshinUID
+name-en: GenshinUID
+desc: 支持OneBot(QQ)、QQ频道、微信、开黑啦、Telegram的全功能原神Bot插件。
+url: https://github.com/KimigaiiWuyi/GenshinUID
+os: true
+repo: https://github.com/KimigaiiWuyi/GenshinUID
+alive: true
+
+id: genshin-dev-api
+name: genshin.dev API
+name-zh: genshin.dev API
+name-en: genshin.dev API
+desc: 为米哈游制作的游戏《原神》提供数据的API。
+url: https://github.com/genshindev/api
+os: true
+repo: https://github.com/genshindev/api
+alive: false
+
+id: gi-cutscenes
+name: GI-cutscenes
+name-zh: GI-cutscenes
+name-en: GI-cutscenes
+desc: 原神过场动画解包项目。
+url: https://github.com/ToaHartor/GI-cutscenes
+os: true
+repo: https://github.com/ToaHartor/GI-cutscenes
+alive: false
+
+id: genshin-cel-shader-urp
+name: GenshinCelShaderURP
+name-zh: GenshinCelShaderURP
+name-en: GenshinCelShaderURP
+desc: 基于Unity引擎URP管线的卡通渲染项目，旨在创建一套能还原原神角色卡通渲染方式的渲染库。
+url: https://github.com/Gaolingx/GenshinCelShaderURP
+os: true
+repo: https://github.com/Gaolingx/GenshinCelShaderURP
+alive: false
+
+id: genshin-datasets
+name: Genshin Datasets For SVC/SVS/TTS
+name-zh: 原神数据集
+name-en: Genshin Datasets For SVC/SVS/TTS
+desc: 原神 & 星穹铁道 & 崩坏3 & 绝区零 & 鸣潮AI二创素材合集（游戏语音数据集）。
+url: https://github.com/AI-Hobbyist/Genshin_Datasets
+os: true
+repo: https://github.com/AI-Hobbyist/Genshin_Datasets
+alive: true
+
+id: sam-toki-mouse-cursors
+name: Sam-Toki-Mouse-Cursors
+name-zh: Sam-Toki-Mouse-Cursors
+name-en: Sam-Toki-Mouse-Cursors
+desc: 一套原创极简风格鼠标指针，适用于 Windows 系统。部分设计来源于「孤独摇滚！」「原神」「Silent Witch 沉默魔女的秘密」。
+url: https://github.com/SamToki/Sam-Toki-Mouse-Cursors
+os: true
+repo: https://github.com/SamToki/Sam-Toki-Mouse-Cursors
+alive: true
+
+id: anime-studio
+name: AnimeStudio
+name-zh: AnimeStudio
+name-en: AnimeStudio
+desc: 游戏资源解包工具。
+url: https://github.com/Escartem/AnimeStudio
+os: true
+repo: https://github.com/Escartem/AnimeStudio
+alive: true
+
+id: hoyo-toon
+name: HoyoToon
+name-zh: HoyoToon
+name-en: HoyoToon
+desc: 一款为内置管道设计的着色器，旨在准确还原Hoyoverse游戏以及现在的《鸣潮》的着色风格。
+url: https://github.com/Hoyotoon/HoyoToon
+os: true
+repo: https://github.com/Hoyotoon/HoyoToon
+alive: true

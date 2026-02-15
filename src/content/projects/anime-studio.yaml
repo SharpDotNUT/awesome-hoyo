@@ -1,0 +1,6 @@
+id: anime-studio
+name: AnimeStudio
+desc: 游戏资源解包工具。
+os: true
+repo: https://github.com/Escartem/AnimeStudio
+alive: true

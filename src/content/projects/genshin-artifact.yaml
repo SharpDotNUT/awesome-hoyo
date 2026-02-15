@@ -1,0 +1,8 @@
+id: genshin-artifact
+name: 莫娜占卜铺
+name-en: Mona Uranai
+desc: 伤害计算与分析、圣遗物配装与分析工具。
+url: https://www.mona-uranai.com/
+os: true
+repo: https://github.com/wormtql/genshin_artifact
+alive: false

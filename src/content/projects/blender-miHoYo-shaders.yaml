@@ -1,0 +1,7 @@
+id: blender-miHoYo-shaders
+name: Blender miHoYo Shaders
+desc: 适用于 Blender/Goo Engine 3.3 及以上版本的 HoYoverse 着色器。
+url: https://github.com/festivities/Blender-miHoYo-Shaders
+os: true
+repo: https://github.com/festivities/Blender-miHoYo-Shaders
+alive: false

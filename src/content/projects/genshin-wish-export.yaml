@@ -1,0 +1,7 @@
+id: genshin-wish-export
+name: 原神祈愿记录导出工具
+name-en: Genshin Wish Export
+desc: 通过读取游戏日志或者代理模式获取访问游戏祈愿记录 API 所需的 authKey，然后再使用获取到的 authKey 来读取游戏祈愿记录。
+os: true
+repo: https://github.com/biuuu/genshin-wish-export
+alive: true

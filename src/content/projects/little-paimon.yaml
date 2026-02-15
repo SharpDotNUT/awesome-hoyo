@@ -1,0 +1,8 @@
+id: little-paimon
+name: 小派蒙
+name-en: Little Paimon
+desc: 基于 Nonebot2 的原神机器人，包括但不限于UID面板查询、抽卡记录分析、游戏攻略图鉴、实时便签、原石札记、群聊学习、群管等功能。
+url: https://docs.paimon.cherishmoon.top/
+os: true
+repo: https://github.com/CMHopeSunshine/LittlePaimon
+alive: false

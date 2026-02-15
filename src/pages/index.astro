@@ -1,11 +1,21 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import NavItem from '../components/NavItem.vue';
+import { getCollection } from 'astro:content';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+// 加载导航数据
+const rawItems = await getCollection('projects');
+
+const items = rawItems.sort((a, b) => (a.data?.top ? -1 : 1));
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="米哈游导航站">
+  <main class="max-w-300">
+    <p class="mt-40 mb-40 text-2xl shadow-black shadow-2xl text-center">
+      这是一个收录米哈游游戏相关项目的导航站
+    </p>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-2">
+      {items.map((item) => <NavItem item={item.data} client:load />)}
+    </div>
+  </main>
 </Layout>

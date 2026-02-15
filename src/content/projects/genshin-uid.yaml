@@ -1,0 +1,8 @@
+id: genshin-uid
+name: 早柚核心
+name-en: GsCore(GenshinUID)
+desc: 支持 OneBot(QQ)、QQ频道、微信、开黑啦、Telegram 的全功能原神 Bot 插件。
+url: https://docs.sayu-bot.com/
+os: true
+repo: https://github.com/KimigaiiWuyi/GenshinUID
+alive: true

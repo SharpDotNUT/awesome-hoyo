@@ -1,0 +1,7 @@
+id: paimon-moe
+name: Paimon.moe
+desc: 帮助你规划材料收集与体力消耗，记录你的游戏进度与祈愿结果。
+url: https://paimon.moe/
+os: true
+repo: https://github.com/MadeBaruna/paimon-moe
+alive: true

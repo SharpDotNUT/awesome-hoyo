@@ -1,0 +1,6 @@
+id: hoyo-glyphs
+name: HoYo Glyphs
+desc: 这个仓库储存了米哈游的游戏里的架空文字的字体。
+os: true
+repo: https://github.com/SpeedyOrc-C/HoYo-Glyphs
+alive: false

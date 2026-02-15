@@ -1,0 +1,7 @@
+id: collapse
+name: Collapse
+desc: 启动器为所有当前已发布的米哈游游戏的游戏提供支持，甚至通过其插件系统支持外部游戏！
+url: https://collapselauncher.com/
+os: true
+repo: https://github.com/CollapseLauncher/Collapse
+alive: true

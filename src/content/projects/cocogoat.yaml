@@ -1,0 +1,9 @@
+id: cocogoat
+name: 椰羊
+name-en: Cocogoat
+desc: 成就管理工具。
+top: true
+url: https://cocogoat.work/
+os: true
+repo: https://github.com/YuehaiTeam/cocogoat
+alive: true

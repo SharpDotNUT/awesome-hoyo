@@ -1,0 +1,6 @@
+id: genshin-dev-api
+name: genshin.dev API
+desc: 为米哈游制作的游戏《原神》提供数据的API。
+os: true
+repo: https://github.com/genshindev/api
+alive: false

@@ -1,0 +1,7 @@
+id: genshin-optimizer
+name: Genshin Optimizer
+desc: 一个托管不同抽卡游戏优化网站的仓库。旨在帮助玩家优化神器以最大化角色的发挥，同时提供简洁、结构化的用户界面，并提供实时结果。
+url: https://frzyc.github.io/genshin-optimizer/
+os: true
+repo: https://github.com/frzyc/genshin-optimizer
+alive: true

@@ -1,0 +1,6 @@
+id: yas
+name: Yas
+desc: 基于 SVTR 字符识别模型，使用原神字体对原神中会出现的字符串进行训练，达到更高的速度和更精确的结果。导出结果可以导入分析工具进行配装或者其他计算。
+os: true
+repo: https://github.com/wormtql/yas
+alive: false

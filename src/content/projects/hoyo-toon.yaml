@@ -1,0 +1,6 @@
+id: hoyo-toon
+name: HoyoToon
+desc: 一款为内置管道设计的着色器，旨在准确还原 Hoyoverse 游戏以及现在的《鸣潮》的着色风格。
+os: true
+repo: https://github.com/Hoyotoon/HoyoToon
+alive: true

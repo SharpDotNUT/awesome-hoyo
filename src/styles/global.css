@@ -1,0 +1,22 @@
+/* @import url('https://fonts.font.im/css2?family=Noto+Sans:wght@100..900&display=swap'); */
+/* @import url('https://fonts.font.im/css2?family=Noto+Sans+SC:wght@100..900&display=swap'); */
+@import 'tailwindcss';
+
+body {
+  font-family: 'Noto Sans SC', 'Noto Sans', sans-serif;
+  color: #eee;
+  background-image: url('./bg.svg');
+  background-repeat: repeat;
+}
+
+body::selection {
+  background-color: var(--color-primary);
+  color: #000;
+}
+
+main {
+}
+
+@theme {
+  --color-primary: #4ea4dc;
+}

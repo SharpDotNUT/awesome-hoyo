@@ -1,0 +1,20 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='380' height='100'>
+  <!-- 添加黑色背景 -->
+  <rect width='100%' height='100%' fill='#111' />
+  <text 
+    x='20' 
+    y='20' 
+    fill='#7777' 
+    font-size='10'
+  >
+    TECH OTAKUS SAVE THE WORLD
+  </text>
+  <text 
+    x='200' 
+    y='60' 
+    fill='#7777' 
+    font-size='10'
+  >
+    TECH OTAKUS SAVE THE WORLD
+  </text>
+</svg>
